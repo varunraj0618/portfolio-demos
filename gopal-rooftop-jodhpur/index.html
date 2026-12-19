@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gopal Roof Top Restaurant — Jodhpur, Rajasthan (Concept Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=DM+Sans:wght@400;500;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,500;0,700;1,500&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f3ee;--bg2:#e8e3da;--paper:#ffffff;
+    --ink:#1b2432;--ink2:#445063;--muted:#6c7687;
+    --accent:#1f4b82;--accent2:#c46d2d;--line:rgba(27,36,50,.12);
+    --serif:'Playfair Display', Georgia, serif;--sans:'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --shadow:0 22px 48px -24px rgba(0,0,0,.22);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  img,svg{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+
+  .concept-bar{background:#1f4b82;color:#fffdf9;font-size:12.5px;letter-spacing:.01em;padding:9px 16px;text-align:center}
+  .concept-bar strong{font-weight:700}
+
+  header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{font-family:var(--serif);font-size:21px;font-weight:700;text-decoration:none;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+  .brand-dot{width:10px;height:10px;border-radius:999px;background:var(--accent);flex:none}
+  nav.links{display:flex;align-items:center;gap:22px;font-size:14.5px;color:var(--ink2)}
+  nav.links a{text-decoration:none}
+  nav.links a:hover{color:var(--accent)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;font-family:var(--sans);font-size:14.5px;font-weight:600;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .15s ease,opacity .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--accent);color:#fffdf9}
+  .btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+  .hero{padding:44px 0 64px}
+  .hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+  .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:13.5px;color:var(--ink2)}
+  .pill b{color:var(--accent)}
+  h1,h2,h3{font-family:var(--serif);line-height:1.12;margin:0}
+  .hero h1{font-size:clamp(36px,5.2vw,62px);letter-spacing:-.02em;margin-bottom:18px}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .lead{font-size:18px;color:var(--ink2);max-width:560px;margin:0 0 26px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-note{margin-top:16px;font-size:13.5px;color:var(--muted)}
+
+  .hero-art{position:relative}
+  .frame{position:relative;border-radius:200px 200px 24px 24px;overflow:hidden;background:linear-gradient(180deg,#e8a66c 0%,#b85d35 45%,#1f4b82 100%);aspect-ratio:4/4.6;box-shadow:var(--shadow);border:6px solid var(--paper);outline:1px solid var(--line)}
+  .frame svg{width:100%;height:100%;object-fit:cover}
+  .fcard{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);max-width:240px}
+  .fcard b{display:block;font-size:14.5px;color:var(--ink)}
+  .fcard span{display:block;font-size:12.5px;color:var(--muted);line-height:1.35}
+  .fc1{left:-18px;bottom:28px}
+  .fc2{right:-14px;top:36px}
+
+  .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+  .trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:24px 0}
+  .tstat .n{font-family:var(--serif);font-size:28px;font-weight:700;color:var(--accent);line-height:1.1}
+  .tstat .l{font-size:13.5px;color:var(--ink2);margin-top:4px}
+
+  section{padding:76px 0}
+  .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  section h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:16px;letter-spacing:-.015em}
+  .subhead{font-size:17px;color:var(--ink2);max-width:660px;margin:0 0 34px}
+
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 12px 30px -24px rgba(0,0,0,.35)}
+  .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent2);background:color-mix(in srgb,var(--accent2) 13%,transparent);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+  .card h3{font-size:22px;margin-bottom:8px}
+  .card p{margin:0;color:var(--ink2);font-size:15px}
+
+  .story-box{background:var(--bg2);border:1px solid var(--line);border-radius:26px;padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+  .story-box p{color:var(--ink2);font-size:16.5px;margin:0}
+  .fact-list{display:grid;gap:12px}
+  .fact{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px}
+  .fact b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:3px}
+
+  .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .rev{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+  .rev blockquote{margin:0;font-family:var(--serif);font-size:18px;line-height:1.5;color:var(--ink)}
+  .rev .by{font-size:13px;color:var(--muted)}
+  .rev .by b{color:var(--ink2)}
+
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+  .map-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+  .map-card svg{width:100%;height:auto;flex:1}
+  .map-foot{padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);flex-wrap:wrap}
+  .map-foot b{display:block;font-size:15px}
+  .map-foot span{font-size:13px;color:var(--muted)}
+  .info-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+  .info-row{padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .info-row:last-of-type{border-bottom:0;padding-bottom:0}
+  .info-row small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
+  .info-row p{margin:0;font-size:15.5px;color:var(--ink)}
+
+  footer{border-top:1px solid var(--line);background:var(--bg2);padding:34px 0 88px;font-size:13.5px;color:var(--ink2)}
+  footer .row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+  footer .foot-note{margin-top:16px;font-size:12.5px;color:var(--muted)}
+
+  .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;gap:10px;background:var(--paper);border:1px solid var(--line);padding:10px;border-radius:999px;box-shadow:var(--shadow)}
+  .mbar button,.mbar a{flex:1;padding:11px 14px;border-radius:999px;font-size:14px;font-weight:600;text-align:center;text-decoration:none;border:0;cursor:pointer;font-family:var(--sans)}
+  .mbar .mail{background:var(--accent);color:#fffdf9}
+  .mbar .dir{background:var(--bg2);color:var(--ink)}
+
+  .modal{position:fixed;inset:0;z-index:50;background:rgba(10,10,14,.62);display:none;align-items:center;justify-content:center;padding:16px}
+  .modal.open{display:flex}
+  .dialog{position:relative;width:min(540px,100%);max-height:90vh;overflow-y:auto;background:#ffffff;color:var(--ink);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:var(--shadow)}
+  .dialog .close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:20px;cursor:pointer}
+  .dialog h3{font-size:26px;margin-bottom:6px;padding-right:36px}
+  .dialog .sub{font-size:14px;color:var(--muted);margin:0 0 18px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .field{margin-bottom:12px}
+  .field label{display:block;font-size:13px;font-weight:600;margin-bottom:5px;color:var(--ink2)}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14.5px}
+  .preview{display:none;margin-top:16px;padding:16px;border-radius:16px;background:var(--bg2);border:1px solid var(--line)}
+  .preview.show{display:block}
+  .preview .meta{font-size:12.5px;color:var(--muted);margin-bottom:10px}
+  .preview pre{margin:0 0 14px;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;background:var(--paper);padding:12px;border-radius:10px;border:1px solid var(--line);color:var(--ink)}
+  .preview .actions{display:flex;flex-wrap:wrap;gap:10px}
+
+  @media (max-width:860px){
+    nav.links{display:none}
+    .hero .wrap,.story-box,.visit-grid{grid-template-columns:1fr}
+    .hero{padding:28px 0 44px}
+    .trust .wrap{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+    .fc1{left:10px;bottom:14px}
+    .fc2{right:10px;top:14px}
+    .story-box{padding:26px}
+    .mbar{display:flex}
+  }
+  @media (max-width:520px){
+    .grid2{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<div class="concept-bar">
+  <strong>Unofficial concept preview</strong> — prepared as a website demo for Gopal Roof Top Restaurant (Jodhpur). Not affiliated with or published by the business.
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>Gopal Rooftop</a>
+    <nav class="links" aria-label="Primary">
+      <a href="#highlights">Highlights</a>
+      <a href="#story">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit &amp; Contact</a>
+    </nav>
+    <button class="btn btn-primary" type="button" data-book>Reserve by email</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="pills">
+          <span class="pill"><b>4.8★</b> 492 Tripadvisor · 1,181 Google reviews</span>
+          <span class="pill">Jodhpur, Rajasthan</span>
+        </div>
+        <h1>Gopal Roof Top Restaurant: <em>royal Rajasthani rooftop dining</em></h1>
+        <p class="lead">Steps from Toorji Ka Jhalra stepwell and beneath the glow of Mehrangarh Fort—famous for slow-cooked Laal Maas with 23 royal spices, Ker Sangri, and warm family hospitality.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" type="button" data-book>Reserve by email</button>
+          <a class="btn btn-ghost" href="#visit">Location &amp; hours</a>
+        </div>
+        <p class="hero-note">Panoramic Mehrangarh Fort views in the Blue City · Direct email: shaktis.gopal@gmail.com</p>
+      </div>
+      <div class="hero-art">
+        <div class="frame"><svg viewBox="0 0 400 460" aria-hidden="true"><defs><linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f2c48c"/><stop offset="44%" stop-color="#c46d2d"/><stop offset="100%" stop-color="#173863"/></linearGradient></defs><rect width="400" height="460" fill="url(#g6)"/><circle cx="308" cy="96" r="34" fill="#fff2d4" opacity=".88"/><path d="M0 245 L58 215 L72 155 L118 155 L130 132 L210 132 L222 155 L278 155 L292 188 L355 210 L400 240 L400 320 L0 320 Z" fill="#6e3c24"/><path d="M72 155 V210 M130 132 V210 M210 132 V210 M278 155 V210" stroke="#995836" stroke-width="2" opacity=".6"/><g><rect x="0" y="298" width="90" height="162" fill="#2c63a6"/><rect x="78" y="316" width="84" height="144" fill="#3a76be"/><rect x="150" y="290" width="96" height="170" fill="#1f4b82"/><rect x="234" y="310" width="88" height="150" fill="#346cb0"/><rect x="312" y="296" width="88" height="164" fill="#255794"/></g><g fill="#ffe7a8" opacity=".85"><rect x="26" y="328" width="14" height="20" rx="2"/><rect x="108" y="346" width="14" height="20" rx="2"/><rect x="188" y="322" width="16" height="22" rx="2"/><rect x="270" y="340" width="14" height="20" rx="2"/><rect x="348" y="328" width="14" height="20" rx="2"/></g></svg></div>
+        <div class="fcard fc1"><b>4.8★ Guest Rating</b><span>492 Tripadvisor · 1,181 Google reviews</span></div>
+        <div class="fcard fc2"><b>Jodhpur</b><span>Rooftop Rajasthani Cuisine &amp; Laal Maas Restaurant</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <div class="tstat"><div class="n">4.8★</div><div class="l">492 Tripadvisor reviews</div></div>
+      <div class="tstat"><div class="n">4.6★</div><div class="l">1,181 Google reviews</div></div>
+      <div class="tstat"><div class="n">23 Spices</div><div class="l">Signature Laal Maas</div></div>
+      <div class="tstat"><div class="n">Daily</div><div class="l">8:00 AM – 11:00 PM</div></div>
+    </div>
+  </div>
+
+  <section id="highlights">
+    <div class="wrap">
+      <div class="eyebrow">What Guests Love</div>
+      <h2>From the rooftop kitchen</h2>
+      <p class="subhead">Every highlight below reflects verified public listings and guest reviews for Gopal Roof Top Restaurant in Jodhpur.</p>
+      <div class="cards">
+        <article class="card"><span class="tag">23 spices &amp; Kashmiri chilli</span><h3>Signature Royal Laal Maas</h3><p>Tender slow-cooked lamb curry prepared with 23 royal spices and Kashmiri chillies—praised by diners as the best in Jodhpur.</p></article>
+        <article class="card"><span class="tag">Rajasthani heritage</span><h3>Traditional Ker Sangri &amp; Veg Thalis</h3><p>Authentic desert-bean Ker Sangri, homestyle dals, breads, and thoughtful gluten-free dishes cooked fresh to order.</p></article>
+        <article class="card"><span class="tag">Unforgettable view</span><h3>Mehrangarh Fort Sunset Terrace</h3><p>Open-air rooftop tables overlooking the illuminated sandstone ramparts of Mehrangarh Fort and Jodhpur’s blue old city.</p></article>
+        <article class="card"><span class="tag">8 AM – 11 PM daily</span><h3>Breakfast Through Late Dinner</h3><p>Welcoming travellers from morning chai and breakfast through starlit fort-view dinners.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" style="padding-top:16px">
+    <div class="wrap">
+      <div class="story-box">
+        <div>
+          <div class="eyebrow">About Gopal Rooftop</div>
+          <h2>A Blue City rooftop treasured for views, spices &amp; warmth</h2>
+          <p>Perched in Makrana Mohalla right near Mehrangarh Fort and Toorji Ka Jhalra, Gopal Roof Top Restaurant pairs sweeping views of Jodhpur’s iconic blue houses and illuminated fort walls with honest, reasonably priced Rajasthani cooking—from signature Laal Maas and Ker Sangri to gluten-free options.</p>
+        </div>
+        <div class="fact-list">
+          
+          <div class="fact"><b>Category</b>Rooftop Rajasthani Cuisine &amp; Laal Maas Restaurant</div>
+          <div class="fact"><b>Hours</b>Open daily: 8:00 AM – 11:00 PM</div>
+          <div class="fact"><b>Direct Email</b>shaktis.gopal@gmail.com</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="eyebrow">Verified Public Reviews</div>
+      <h2>What guests are saying</h2>
+      <div class="reviews">
+        <article class="rev"><blockquote>“It was quite a climb up to the roof top, especially with my cricked knee… but worth it so much! The food (we had Laal Maas, the best we had till date, and ker sangri) was excellent; the view from the roof top was unbelievable.”</blockquote><div class="by"><b>Verified Diner</b> · Wanderlog / Tripadvisor</div></article>
+        <article class="rev"><blockquote>“The ambience is absolutely beautiful, the rooftop views are amazing, and the food is delicious. The hospitality and service were excellent, with staff making sure everything was perfect.”</blockquote><div class="by"><b>Verified Diner</b> · Wanderlog / Google</div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:16px">
+    <div class="wrap">
+      <div class="eyebrow">Find Us &amp; Enquire</div>
+      <h2>Visit Gopal Roof Top Restaurant in Jodhpur</h2>
+      <div class="visit-grid">
+        <div class="map-card">
+          <svg viewBox="0 0 500 320" aria-hidden="true"><rect width="500" height="320" fill="#e9edf2"/><path d="M0 0 H210 L180 120 L70 155 L0 140 Z" fill="#d9c0a3"/><text x="95" y="75" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#5e3a20">Mehrangarh Fort</text><g stroke="#ffffff" stroke-width="12" fill="none" stroke-linecap="round"><path d="M90 150 L250 185 L440 265"/><path d="M250 185 L350 85"/><path d="M180 320 L250 185"/></g><rect x="320" y="102" width="38" height="26" rx="4" fill="#7aa4c4"/><text x="340" y="144" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#2b4c6e">Toorji Ka Jhalra</text><g transform="translate(250 180)"><circle r="26" fill="#1f4b82" opacity=".18"/><path d="M0 6 C-12 -12 -18 -20 -18 -28 A18 18 0 0 1 18 -28 C18 -20 12 -12 0 6 Z" fill="#c46d2d"/><circle cx="0" cy="-26" r="6" fill="#fff"/></g><text x="250" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#1b2432">Makrana Mohalla, Jodhpur</text></svg>
+          <div class="map-foot">
+            <div><b>Gopal Roof Top Restaurant</b><span>Jodhpur, Rajasthan</span></div>
+            <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gopal%20Roof%20Top%20Restaurant%20Makrana%20Mohalla%20near%20Mehrangarh%20Fort%20Jodhpur%20Rajasthan" style="padding:9px 16px;font-size:13.5px">Open Google Maps</a>
+          </div>
+        </div>
+        <div class="info-card">
+          <div>
+            <div class="info-row"><small>Address</small><p>Makrana Mohalla, Near Mehrangarh Fort, Sodagaran Mohalla, Jodhpur, Rajasthan 342001</p></div>
+            <div class="info-row"><small>Hours</small><p>Open daily: 8:00 AM – 11:00 PM</p></div>
+            <div class="info-row"><small>Phone</small><p><a href="tel:+919828230781">+91 98282 30781</a></p></div>
+            <div class="info-row"><small>Email</small><p><a href="mailto:shaktis.gopal@gmail.com">shaktis.gopal@gmail.com</a></p></div>
+          </div>
+          <div class="cta-row">
+            <button class="btn btn-primary" type="button" data-book>Reserve by email</button>
+            <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.facebook.com/gopalrooftop">Facebook Page</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div><b>Gopal Roof Top Restaurant</b><br>Makrana Mohalla, Near Mehrangarh Fort, Sodagaran Mohalla, Jodhpur, Rajasthan 342001</div>
+      <div>Email: <a href="mailto:shaktis.gopal@gmail.com">shaktis.gopal@gmail.com</a><br>Phone: +91 98282 30781</div>
+    </div>
+    <div class="foot-note">
+      Website concept preview only. Unofficial demo prepared as a proposal; not affiliated with or published by Gopal Roof Top Restaurant.<br>
+      Sources: Public listings on Facebook (gopalrooftop), Tripadvisor, Wanderlog, and Zomato.
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" aria-label="Quick actions">
+  <button class="mail" type="button" data-book>Reserve by email</button>
+  <a class="dir" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gopal%20Roof%20Top%20Restaurant%20Makrana%20Mohalla%20near%20Mehrangarh%20Fort%20Jodhpur%20Rajasthan">Directions</a>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="dialog">
+    <button class="close" id="closeModal" type="button" aria-label="Close">×</button>
+    <h3 id="modalTitle">Reserve a fort-view rooftop table</h3>
+    <p class="sub">Fill this in to prepare an email to Gopal Roof Top Restaurant (shaktis.gopal@gmail.com). Nothing is sent automatically until you send it from your own email app.</p>
+    <form id="bookForm" novalidate>
+      <div class="grid2">
+        <div class="field"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" placeholder="Your name"></div>
+        <div class="field"><label for="fGuests">Guests / Quantity</label>
+          <select id="fGuests" name="guests"><option>1</option><option selected>2</option><option>3–4</option><option>5–8</option><option>9+</option></select></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="fDate">Preferred date</label><input id="fDate" name="date" type="date"></div>
+        <div class="field"><label for="fOpt">Preferred seating</label>
+          <select id="fOpt" name="opt"><option>Sunset dinner (6:00 PM – 8:30 PM)</option><option>Late dinner (8:30 PM – 10:30 PM)</option><option>Lunch with fort view</option><option>Morning breakfast</option></select></div>
+      </div>
+      <div class="field"><label for="fExtra">Menu notes or special requests (optional)</label><textarea id="fExtra" name="extra" rows="3" placeholder="e.g. Fort-facing table for 4, Laal Maas &amp; vegetarian Ker Sangri"></textarea></div>
+      <button class="btn btn-primary" type="submit">Prepare email preview</button>
+    </form>
+    <div class="preview" id="preview" aria-live="polite"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var EMAIL="shaktis.gopal@gmail.com";
+  var BIZ="Gopal Roof Top Restaurant";
+  var GREET="Gopal Roof Top Restaurant team";
+  var SUBJ_PREFIX="Rooftop table reservation";
+  var modal=document.getElementById('modal');
+  var lastFocus=null;
+  function open(){lastFocus=document.activeElement;modal.classList.add('open');document.body.style.overflow='hidden';setTimeout(function(){document.getElementById('fName').focus();},40);}
+  function close(){modal.classList.remove('open');document.body.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+  document.querySelectorAll('[data-book]').forEach(function(el){el.addEventListener('click',open);});
+  document.getElementById('closeModal').addEventListener('click',close);
+  modal.addEventListener('click',function(e){if(e.target===modal)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close();});
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=e.target;
+    var subject=SUBJ_PREFIX+' — '+BIZ+(f.name.value?' ('+f.name.value+')':'');
+    var lines=[
+      'Hello '+GREET+',','',
+      'I would like to make an enquiry with '+BIZ+'.','',
+      'Name: '+(f.name.value||'-'),
+      'Guests / Quantity: '+f.guests.value,
+      'Preferred date: '+(f.date.value||'Flexible'),
+      'Preference: '+f.opt.value
+    ];
+    if(f.extra.value) lines.push('Details: '+f.extra.value);
+    lines.push('','Thank you!');
+    var body=lines.join('\n');
+    var href='mailto:'+EMAIL+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    var p=document.getElementById('preview');
+    p.innerHTML='';
+    var meta=document.createElement('div');meta.className='meta';
+    meta.textContent='Preview only — nothing has been sent. To: '+EMAIL+' · Subject: '+subject;
+    var pre=document.createElement('pre');pre.textContent=body;
+    var actions=document.createElement('div');actions.className='actions';
+    var a=document.createElement('a');a.href=href;a.className='btn btn-primary';a.textContent='Open in email app';
+    var c=document.createElement('button');c.type='button';c.className='btn btn-ghost';c.textContent='Copy email text';
+    c.addEventListener('click',function(){
+      var txt='To: '+EMAIL+'\nSubject: '+subject+'\n\n'+body;
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){c.textContent='Copied';},function(){c.textContent='Copy failed';});}
+      else{c.textContent='Copy not supported';}
+    });
+    actions.appendChild(a);actions.appendChild(c);
+    p.appendChild(meta);p.appendChild(pre);p.appendChild(actions);
+    p.classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>
