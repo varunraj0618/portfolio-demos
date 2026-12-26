@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gloria Homestay — Fort Kochi, Kerala (Concept Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#fbf3e6;--bg2:#f1e0c6;--paper:#fffdf8;--ink:#2d1f1a;--ink2:#5a463d;--muted:#7d685d;--accent:#a8452f;--accent2:#24596d;--line:color-mix(in srgb,#2d1f1a 14%,transparent);--serif:'Libre Baskerville',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,sans-serif;--shadow:0 22px 48px -24px rgba(0,0,0,.28);--shape:24px}
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  img,svg{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+
+  .concept-bar{background:var(--accent);color:#fffdf9;font-size:12.5px;letter-spacing:.01em;padding:9px 16px;text-align:center}
+  .concept-bar strong{font-weight:700}
+
+  header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{font-family:var(--serif);font-size:21px;font-weight:700;text-decoration:none;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+  .brand-dot{width:10px;height:10px;border-radius:999px;background:var(--accent);flex:none}
+  nav.links{display:flex;align-items:center;gap:22px;font-size:14.5px;color:var(--ink2)}
+  nav.links a{text-decoration:none}
+  nav.links a:hover{color:var(--accent)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;font-family:var(--sans);font-size:14.5px;font-weight:600;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .15s ease,opacity .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--accent);color:#fffdf9}
+  .btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+  .hero{padding:44px 0 64px}
+  .hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+  .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:13.5px;color:var(--ink2)}
+  .pill b{color:var(--accent)}
+  h1,h2,h3{font-family:var(--serif);line-height:1.12;margin:0}
+  .hero h1{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.02em;margin-bottom:18px}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .lead{font-size:18px;color:var(--ink2);max-width:560px;margin:0 0 26px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-note{margin-top:16px;font-size:13.5px;color:var(--muted)}
+
+  .hero-art{position:relative}
+  .frame{position:relative;border-radius:200px 200px 24px 24px;overflow:hidden;background:linear-gradient(180deg,#f5d08d 0%,#d97e38 48%,#264653 100%);aspect-ratio:4/4.6;box-shadow:var(--shadow);border:6px solid var(--paper);outline:1px solid var(--line)}
+  .frame svg{width:100%;height:100%;object-fit:cover}
+  .fcard{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);max-width:240px}
+  .fcard b{display:block;font-size:14.5px;color:var(--ink)}
+  .fcard span{display:block;font-size:12.5px;color:var(--muted);line-height:1.35}
+  .fc1{left:-18px;bottom:28px}
+  .fc2{right:-14px;top:36px}
+
+  .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+  .trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:24px 0}
+  .tstat .n{font-family:var(--serif);font-size:28px;font-weight:700;color:var(--accent);line-height:1.1}
+  .tstat .l{font-size:13.5px;color:var(--ink2);margin-top:4px}
+
+  section{padding:76px 0}
+  .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  section h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:16px;letter-spacing:-.015em}
+  .subhead{font-size:17px;color:var(--ink2);max-width:660px;margin:0 0 34px}
+
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 12px 30px -24px rgba(0,0,0,.35)}
+  .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent2);background:color-mix(in srgb,var(--accent2) 13%,transparent);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+  .card h3{font-size:22px;margin-bottom:8px}
+  .card p{margin:0;color:var(--ink2);font-size:15px}
+
+  .story-box{background:var(--bg2);border:1px solid var(--line);border-radius:26px;padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+  .story-box p{color:var(--ink2);font-size:16.5px;margin:0}
+  .fact-list{display:grid;gap:12px}
+  .fact{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px}
+  .fact b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:3px}
+
+  .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .rev{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+  .rev blockquote{margin:0;font-family:var(--serif);font-size:18px;line-height:1.5;color:var(--ink)}
+  .rev .by{font-size:13px;color:var(--muted)}
+  .rev .by b{color:var(--ink2)}
+
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+  .map-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+  .map-card svg{width:100%;height:auto;flex:1}
+  .map-foot{padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);flex-wrap:wrap}
+  .map-foot b{display:block;font-size:15px}
+  .map-foot span{font-size:13px;color:var(--muted)}
+  .info-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+  .info-row{padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .info-row:last-of-type{border-bottom:0;padding-bottom:0}
+  .info-row small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
+  .info-row p{margin:0;font-size:15.5px;color:var(--ink)}
+
+  footer{border-top:1px solid var(--line);background:var(--bg2);padding:34px 0 88px;font-size:13.5px;color:var(--ink2)}
+  footer .row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+  footer .foot-note{margin-top:16px;font-size:12.5px;color:var(--muted)}
+
+  .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;gap:10px;background:var(--paper);border:1px solid var(--line);padding:10px;border-radius:999px;box-shadow:var(--shadow)}
+  .mbar button,.mbar a{flex:1;padding:11px 14px;border-radius:999px;font-size:14px;font-weight:600;text-align:center;text-decoration:none;border:0;cursor:pointer;font-family:var(--sans)}
+  .mbar .mail{background:var(--accent);color:#fffdf9}
+  .mbar .dir{background:var(--bg2);color:var(--ink)}
+
+  .modal{position:fixed;inset:0;z-index:50;background:rgba(10,10,14,.62);display:none;align-items:center;justify-content:center;padding:16px}
+  .modal.open{display:flex}
+  .dialog{position:relative;width:min(540px,100%);max-height:90vh;overflow-y:auto;background:#fffdf9;color:var(--ink);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:var(--shadow)}
+  .dialog .close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:20px;cursor:pointer}
+  .dialog h3{font-size:26px;margin-bottom:6px;padding-right:36px}
+  .dialog .sub{font-size:14px;color:var(--muted);margin:0 0 18px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .field{margin-bottom:12px}
+  .field label{display:block;font-size:13px;font-weight:600;margin-bottom:5px;color:var(--ink2)}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14.5px}
+  .preview{display:none;margin-top:16px;padding:16px;border-radius:16px;background:var(--bg2);border:1px solid var(--line)}
+  .preview.show{display:block}
+  .preview .meta{font-size:12.5px;color:var(--muted);margin-bottom:10px}
+  .preview pre{margin:0 0 14px;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;background:var(--paper);padding:12px;border-radius:10px;border:1px solid var(--line);color:var(--ink)}
+  .preview .actions{display:flex;flex-wrap:wrap;gap:10px}
+
+  @media (max-width:860px){
+    nav.links{display:none}
+    .hero .wrap,.story-box,.visit-grid{grid-template-columns:1fr}
+    .hero{padding:28px 0 44px}
+    .trust .wrap{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+    .fc1{left:10px;bottom:14px}
+    .fc2{right:10px;top:14px}
+    .story-box{padding:26px}
+    .mbar{display:flex}
+  }
+  @media (max-width:520px){
+    .grid2{grid-template-columns:1fr}
+  }
+
+  .right .fc1{left:auto;right:-14px}
+  .frame{border-radius:var(--shape)}
+  .flip .hero .wrap>div:first-child{order:2}
+  .direct{background:var(--accent2);color:#fff}
+  .direct .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  .direct h2{color:#fff}.direct p{margin:0 0 22px;opacity:.9;font-size:17px;max-width:46ch}
+  .direct .btn{background:#fff;color:var(--accent2)}
+  .steps{list-style:none;margin:0;padding:0}
+  .steps li{padding:16px 0;border-top:1px solid rgba(255,255,255,.25);font-size:16px}
+  .steps b{display:block;font-family:var(--serif);font-size:20px}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+  .err{color:#a3271a;font-size:13.5px;margin:0 0 10px}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  @media (max-width:860px){.right .fc1{right:10px}.flip .hero .wrap>div:first-child{order:0}.direct .wrap,.facts{grid-template-columns:1fr}section{padding:56px 0}}
+  @media (max-width:860px){header.top .btn{display:none}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="concept-bar"><strong>Unofficial concept preview</strong>: a sample website made for Gloria Homestay. Not affiliated with or published by the business.</div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>Gloria Homestay</a>
+  <nav class="links" aria-label="Primary"><a href="#stay">The stay</a><a href="#direct">Book direct</a><a href="#visit">Find us</a></nav>
+  <button class="btn btn-primary" type="button" data-book>Check dates</button>
+</div></header>
+<main id="top">
+  <section class="hero"><div class="wrap">
+    <div>
+      <div class="pills"><span class="pill"><b>8.9/10</b> 181 Booking.com reviews</span><span class="pill">Fort Kochi, Kerala</span></div>
+      <h1>Your own terrace <em>in old Fort Kochi</em></h1>
+      <p class="lead">An air-conditioned double with a private terrace, less than a kilometre from the beach. Drop your bags and walk.</p>
+      <div class="cta-row"><button class="btn btn-primary" type="button" data-book>Check dates</button><a class="btn btn-ghost" href="#stay">See the stay</a></div>
+    </div>
+    <div class="hero-art"><div class="frame"><svg viewBox="0 0 400 460" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of the setting. Your own photos would go here."><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e3c0"/><stop offset=".55" stop-color="#f0b27a"/><stop offset="1" stop-color="#c9694a"/></linearGradient></defs><rect width="400" height="460" fill="url(#g)"/><circle cx="310" cy="96" r="34" fill="#fff4d6"/><rect y="330" width="400" height="130" fill="#2f6f86"/><g stroke="#3b241b" stroke-width="5" fill="none"><path d="M70 350 L150 130 M118 350 L150 130 M150 130 L290 190 M150 130 L40 210"/><path d="M290 190 L230 290 M290 190 L350 290 M230 290 Q290 330 350 290" stroke-width="3"/><path d="M250 258 L330 258 M240 275 L342 275 M290 190 L270 304 M290 190 L312 304" stroke-width="1.5"/></g><path d="M0 344 H140 V360 H0Z" fill="#6b4632"/><g transform="translate(20 390)"><path d="M160 14 Q230 42 310 10 L292 36 Q230 50 176 36Z" fill="#f7e3c0"/></g><g stroke="#8fc3d1" stroke-width="3" fill="none"><path d="M20 400 q20 -8 40 0 t40 0"/><path d="M60 434 q20 -8 40 0 t40 0"/></g></svg></div>
+      <div class="fcard fc1"><b>Your photos go here</b><span>This drawing is a placeholder</span></div></div>
+  </div></section>
+  <div class="trust"><div class="wrap"><div class="tstat"><div class="n">8.9/10</div><div class="l">181 Booking.com reviews</div></div><div class="tstat"><div class="n">4.6/5</div><div class="l">132 Google reviews</div></div><div class="tstat"><div class="n">&lt;1 km</div><div class="l">to Fort Kochi beach</div></div><div class="tstat"><div class="n">24 hr</div><div class="l">front desk</div></div></div></div>
+  <section id="stay"><div class="wrap">
+    <h2>A simple base for a walkable old town</h2>
+    <div class="cards"><article class="card"><span class="tag">Room</span><h3>Double with private terrace</h3><p>Air conditioning, a private bathroom and free Wi-Fi.</p></article><article class="card"><span class="tag">Kitchen</span><h3>Cook, or learn to</h3><p>A shared kitchen, and cooking classes on request.</p></article><article class="card"><span class="tag">Getting here</span><h3>Airport shuttle</h3><p>Arranged on request. Free parking if you drive.</p></article><article class="card"><span class="tag">Handy</span><h3>Luggage and laundry</h3><p>Useful at the start or end of a longer Kerala trip.</p></article></div>
+    <div class="facts"><div class="fact"><b>Check-in / out</b>From 12 noon / by 12 noon</div><div class="fact"><b>Airport</b>Cochin International, about 44 km</div><div class="fact"><b>Beach</b>Less than 1 km</div></div>
+  </div></section>
+  <section id="direct" class="direct"><div class="wrap">
+    <div><h2>Talk to us, not a booking site</h2><p>Send your dates straight to the homestay. You get a personal reply, and the booking stays between you and us.</p><button class="btn" type="button" data-book>Send your dates</button></div>
+    <ol class="steps"><li><b>Pick your dates</b>Tell us who is coming and what you need.</li><li><b>We reply by email</b>With availability and the price.</li><li><b>You confirm with us</b>Questions, meals and pick-ups sorted in the same conversation.</li></ol>
+  </div></section>
+  <section id="visit"><div class="wrap">
+    <h2>Find us in Fort Kochi</h2>
+    <div class="info-card">
+      <div><div class="info-row"><small>Address</small><p>Bastian’s House, 1/691, K.B. Jacob Road, Njaliparambu, Fort Kochi, Kerala 682001</p></div><div class="info-row"><small>Email</small><p><a href="mailto:gloriahomestay@gmail.com">gloriahomestay@gmail.com</a></p></div></div>
+      <div class="cta-row"><button class="btn btn-primary" type="button" data-book>Check dates</button><a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Gloria%20Homestay%20Fort%20Kochi%2C%20Kerala">Open in Google Maps</a></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><div class="row"><div><b>Gloria Homestay</b><br>Bastian’s House, 1/691, K.B. Jacob Road, Njaliparambu, Fort Kochi, Kerala 682001</div><div><a href="mailto:gloriahomestay@gmail.com">gloriahomestay@gmail.com</a></div></div>
+  <div class="foot-note">Website concept preview only, prepared by Varun as a proposal. Not affiliated with or published by Gloria Homestay.<br>Details and ratings come from public listings (Kerala Tourism, Booking.com and Google ratings on Wanderlog), checked December 2026. The owner should confirm them before any real launch.</div></div></footer>
+<div class="mbar" aria-label="Quick actions"><button class="mail" type="button" data-book>Check dates</button><a class="dir" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Gloria%20Homestay%20Fort%20Kochi%2C%20Kerala">Directions</a></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog">
+  <button class="close" id="closeModal" type="button" aria-label="Close">×</button>
+  <h3 id="modalTitle">Check your dates</h3>
+  <p class="sub">This prepares an email to Gloria Homestay. Nothing is sent until you send it from your own email app.</p>
+  <form id="bookForm" novalidate>
+    <div class="grid2"><div class="field"><label for="fDate">Check-in</label><input id="fDate" name="date" type="date"></div><div class="field"><label for="fOut">Check-out</label><input id="fOut" name="out" type="date"></div></div>
+    <div class="grid2"><div class="field"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name"></div><div class="field"><label for="fGuests">Guests</label><select id="fGuests" name="guests"><option>1</option><option selected>2</option><option>3–4</option><option>5+</option></select></div></div>
+    <div class="field"><label for="fOpt">What would you like?</label><select id="fOpt" name="opt"><option>Double room with terrace</option><option>Double room and airport shuttle</option><option>Double room and cooking class</option><option>Longer stay</option></select></div>
+    <div class="field"><label for="fExtra">Anything else? (optional)</label><textarea id="fExtra" name="extra" rows="2"></textarea></div>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn btn-primary" type="submit">Prepare email</button>
+  </form>
+  <div class="preview" id="preview" aria-live="polite"></div>
+</div></div>
+<script>
+(function(){
+  var EMAIL="gloriahomestay@gmail.com";
+  var BIZ="Gloria Homestay";
+  var GREET="Gloria Homestay team";
+  var SUBJ_PREFIX="Stay enquiry";
+  var modal=document.getElementById('modal');
+  var lastFocus=null;
+  function open(){lastFocus=document.activeElement;modal.classList.add('open');document.body.style.overflow='hidden';setTimeout(function(){document.getElementById('fName').focus();},40);}
+  function close(){modal.classList.remove('open');document.body.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+  document.querySelectorAll('[data-book]').forEach(function(el){el.addEventListener('click',open);});
+  document.getElementById('closeModal').addEventListener('click',close);
+  modal.addEventListener('click',function(e){if(e.target===modal)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close();});
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=e.target;var er=document.getElementById('err');er.textContent='';
+    if(f.date.value&&f.out.value&&f.out.value<=f.date.value){er.textContent='Check-out needs to be after check-in.';f.out.focus();return;}
+    var subject=SUBJ_PREFIX+' — '+BIZ+(f.name.value?' ('+f.name.value+')':'');
+    var lines=[
+      'Hello '+GREET+',','',
+      'I would like to stay at '+BIZ+'. Are these dates free, and what would the price be?','',
+      'Name: '+(f.name.value||'-'),
+      'Guests: '+f.guests.value,
+      'Check-in: '+(f.date.value||'Flexible'),
+      'Check-out: '+(f.out.value||'Flexible'),
+      'Preference: '+f.opt.value
+    ];
+    if(f.extra.value) lines.push('Details: '+f.extra.value);
+    lines.push('','Thank you!');
+    var body=lines.join('\n');
+    var href='mailto:'+EMAIL+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    var p=document.getElementById('preview');
+    p.innerHTML='';
+    var meta=document.createElement('div');meta.className='meta';
+    meta.textContent='Preview only — nothing has been sent. To: '+EMAIL+' · Subject: '+subject;
+    var pre=document.createElement('pre');pre.textContent=body;
+    var actions=document.createElement('div');actions.className='actions';
+    var a=document.createElement('a');a.href=href;a.className='btn btn-primary';a.textContent='Open in email app';
+    var c=document.createElement('button');c.type='button';c.className='btn btn-ghost';c.textContent='Copy email text';
+    c.addEventListener('click',function(){
+      var txt='To: '+EMAIL+'\nSubject: '+subject+'\n\n'+body;
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){c.textContent='Copied';},function(){c.textContent='Copy failed';});}
+      else{c.textContent='Copy not supported';}
+    });
+    actions.appendChild(a);actions.appendChild(c);
+    p.appendChild(meta);p.appendChild(pre);p.appendChild(actions);
+    p.classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>
